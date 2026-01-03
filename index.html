@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pr1-linterna</title>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/addons/p5.sound.min.js"></script>
+  </head>
+<body>
+  <div id="app-container">
+    <button id="settingsBtn" aria-label="Configuración"></button>
+
+    <div id="settingsPanel" class="hidden">
+      <h3>Configuración</h3>
+
+      <label class="row">
+        <span>Modo noche</span>
+        <input id="nightToggle" type="checkbox" />
+      </label>
+
+      <label class="row">
+        <span>Duración</span>
+        <select id="durationSelect">
+          <option value="10">10s</option>
+          <option value="30">30s</option>
+          <option value="60">60s</option>
+        </select>
+      </label>
+
+      <label class="row">
+        <span>Parpadeos</span>
+        <input id="blinksRange" type="range" min="2" max="12" step="1" />
+        <span id="blinksValue"></span>
+      </label>
+
+      <button id="closeSettings">Cerrar</button>
+    </div>
+
+    <div id="p5-container"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+  
+</html>
